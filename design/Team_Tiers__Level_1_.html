@@ -1,0 +1,565 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Tiers — Crazy K&#39;s 39443 Waste Log</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f30c0538fa9adaeb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#930013',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B91C24',
+        'light-on-primary-container': '#FFCDC8',
+        'light-secondary': '#9B4427',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE906D',
+        'light-on-secondary-container': '#75280D',
+        'light-tertiary': '#004B6F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006492',
+        'light-on-tertiary-container': '#B4DDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#271816',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F0D4D1',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E7',
+        'light-surface-container-high': '#FFE2DF',
+        'light-surface-container-highest': '#F9DCD9',
+        'light-on-surface': '#271816',
+        'light-surface-variant': '#FFDAD7',
+        'light-on-surface-variant': '#5B403E',
+        'light-outline': '#8F6F6D',
+        'light-outline-variant': '#E3BEBA',
+        'light-inverse-surface': '#3E2C2B',
+        'light-inverse-on-surface': '#FFEDEB',
+        'light-inverse-primary': '#FFB3AD',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB3AD',
+        'dark-on-primary': '#68000A',
+        'dark-primary-container': '#B91C24',
+        'dark-on-primary-container': '#FFCDC8',
+        'dark-secondary': '#FFB59E',
+        'dark-on-secondary': '#5E1700',
+        'dark-secondary-container': '#7C2D12',
+        'dark-on-secondary-container': '#FF9B7C',
+        'dark-tertiary': '#8CCEFF',
+        'dark-on-tertiary': '#00344E',
+        'dark-tertiary-container': '#006492',
+        'dark-on-tertiary-container': '#B4DDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E100E',
+        'dark-on-background': '#F9DCD9',
+        'dark-surface': '#1E100E',
+        'dark-surface-dim': '#1E100E',
+        'dark-surface-bright': '#473533',
+        'dark-surface-container-lowest': '#180A09',
+        'dark-surface-container-low': '#271816',
+        'dark-surface-container': '#2B1C1A',
+        'dark-surface-container-high': '#372624',
+        'dark-surface-container-highest': '#42302F',
+        'dark-on-surface': '#F9DCD9',
+        'dark-surface-variant': '#5B403E',
+        'dark-on-surface-variant': '#E3BEBA',
+        'dark-outline': '#AA8986',
+        'dark-outline-variant': '#5B403E',
+        'dark-inverse-surface': '#F9DCD9',
+        'dark-inverse-on-surface': '#3E2C2B',
+        'dark-inverse-primary': '#B91C24',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col justify-between">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface/95 border-b border-light-outline-variant/40 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <a href="../home-level-1/HomeLevel1.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Level 1 overview" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface-variant hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col min-w-0">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Team Tiers</h1>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Crazy K&#39;s #39443 • Access Levels 1–4</span>
+        </div>
+      </div>
+
+      <span data-design-text-token="mono-md" class="font-mono text-mono-md px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant shrink-0">CK-0001</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Toast Feedback Banner -->
+      <div id="tier-toast" hidden role="status" aria-live="polite" class="rounded-xl bg-light-surface-container-lowest border border-success/40 px-gutter-md py-gutter-sm shadow-sm flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] text-success shrink-0" aria-hidden="true">check_circle</span>
+        <span id="tier-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Updated access tier.</span>
+      </div>
+
+      <!-- Search & Add Staff -->
+      <section aria-label="Search and add staff" class="flex items-center gap-gutter-sm">
+        <div class="relative flex-1">
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input id="staff-search" type="search" placeholder="Search name or CK-ID" aria-label="Search staff by name or employee ID" class="w-full min-h-[44px] pl-10 pr-3 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant/70 focus:outline-none focus:ring-2 focus:ring-light-primary focus:border-light-primary">
+        </div>
+
+        <button id="open-add-staff-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+          <span data-design-text-token="label-md">Add Staff</span>
+        </button>
+      </section>
+
+      <!-- Tier Filter Chips -->
+      <section aria-label="Filter by access tier" class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+        <button type="button" data-tier-filter="all" aria-pressed="true" class="tier-filter-btn shrink-0 min-h-[36px] px-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+          <span data-design-text-token="label-sm">All (6)</span>
+        </button>
+        <button type="button" data-tier-filter="1" aria-pressed="false" class="tier-filter-btn shrink-0 min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface-variant font-label text-label-sm">
+          <span data-design-text-token="label-sm">Level 1</span>
+        </button>
+        <button type="button" data-tier-filter="2" aria-pressed="false" class="tier-filter-btn shrink-0 min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface-variant font-label text-label-sm">
+          <span data-design-text-token="label-sm">Level 2</span>
+        </button>
+        <button type="button" data-tier-filter="3" aria-pressed="false" class="tier-filter-btn shrink-0 min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface-variant font-label text-label-sm">
+          <span data-design-text-token="label-sm">Level 3</span>
+        </button>
+        <button type="button" data-tier-filter="4" aria-pressed="false" class="tier-filter-btn shrink-0 min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface-variant font-label text-label-sm">
+          <span data-design-text-token="label-sm">Level 4</span>
+        </button>
+      </section>
+
+      <!-- Staff List -->
+      <section aria-labelledby="staff-list-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="staff-list-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Store #39443 Roster</h2>
+          <span id="roster-count" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">6 shown</span>
+        </div>
+
+        <div id="staff-list" class="flex flex-col gap-gutter-sm">
+
+          <!-- Staff Row 1: Level 1 -->
+          <article data-staff-card data-name="kendra hayes" data-id="ck-0001" data-tier="1" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Kendra Hayes</span>
+                <div class="flex items-center gap-1.5">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary">CK-0001</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• GM / Owner</span>
+                </div>
+              </div>
+              <span data-tier-badge data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-primary/10 text-light-primary shrink-0">Level 1</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant/30">
+              <label for="tier-select-ck0001" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Access Tier</label>
+              <select id="tier-select-ck0001" data-staff-name="Kendra Hayes" class="tier-select min-h-10 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm px-3 focus:outline-none focus:ring-2 focus:ring-light-primary">
+                <option value="1" selected>Level 1 — AGM / GM / Owner</option>
+                <option value="2">Level 2 — Kitchen Assistant</option>
+                <option value="3">Level 3 — Shift Lead</option>
+                <option value="4">Level 4 — Team Member</option>
+              </select>
+            </div>
+          </article>
+
+          <!-- Staff Row 2: Level 2 -->
+          <article data-staff-card data-name="devon brooks" data-id="ck-3005" data-tier="2" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Devon Brooks</span>
+                <div class="flex items-center gap-1.5">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary">CK-3005</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Kitchen Assistant</span>
+                </div>
+              </div>
+              <span data-tier-badge data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary text-light-on-secondary shrink-0">Level 2</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant/30">
+              <label for="tier-select-ck3005" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Access Tier</label>
+              <select id="tier-select-ck3005" data-staff-name="Devon Brooks" class="tier-select min-h-10 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm px-3 focus:outline-none focus:ring-2 focus:ring-light-primary">
+                <option value="1">Level 1 — AGM / GM / Owner</option>
+                <option value="2" selected>Level 2 — Kitchen Assistant</option>
+                <option value="3">Level 3 — Shift Lead</option>
+                <option value="4">Level 4 — Team Member</option>
+              </select>
+            </div>
+          </article>
+
+          <!-- Staff Row 3: Level 3 -->
+          <article data-staff-card data-name="jordan reyes" data-id="ck-2018" data-tier="3" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Jordan Reyes</span>
+                <div class="flex items-center gap-1.5">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary">CK-2018</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Shift Lead</span>
+                </div>
+              </div>
+              <span data-tier-badge data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary shrink-0">Level 3</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant/30">
+              <label for="tier-select-ck2018" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Access Tier</label>
+              <select id="tier-select-ck2018" data-staff-name="Jordan Reyes" class="tier-select min-h-10 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm px-3 focus:outline-none focus:ring-2 focus:ring-light-primary">
+                <option value="1">Level 1 — AGM / GM / Owner</option>
+                <option value="2">Level 2 — Kitchen Assistant</option>
+                <option value="3" selected>Level 3 — Shift Lead</option>
+                <option value="4">Level 4 — Team Member</option>
+              </select>
+            </div>
+          </article>
+
+          <!-- Staff Row 4: Level 4 -->
+          <article data-staff-card data-name="maya alvarez" data-id="ck-1042" data-tier="4" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Maya Alvarez</span>
+                <div class="flex items-center gap-1.5">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary">CK-1042</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Team Member</span>
+                </div>
+              </div>
+              <span data-tier-badge data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-surface-container-low text-light-on-surface-variant shrink-0">Level 4</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant/30">
+              <label for="tier-select-ck1042" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Access Tier</label>
+              <select id="tier-select-ck1042" data-staff-name="Maya Alvarez" class="tier-select min-h-10 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm px-3 focus:outline-none focus:ring-2 focus:ring-light-primary">
+                <option value="1">Level 1 — AGM / GM / Owner</option>
+                <option value="2">Level 2 — Kitchen Assistant</option>
+                <option value="3">Level 3 — Shift Lead</option>
+                <option value="4" selected>Level 4 — Team Member</option>
+              </select>
+            </div>
+          </article>
+
+          <!-- Staff Row 5: Level 4 -->
+          <article data-staff-card data-name="carlos mendez" data-id="ck-1089" data-tier="4" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Carlos Mendez</span>
+                <div class="flex items-center gap-1.5">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary">CK-1089</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Team Member</span>
+                </div>
+              </div>
+              <span data-tier-badge data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-surface-container-low text-light-on-surface-variant shrink-0">Level 4</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant/30">
+              <label for="tier-select-ck1089" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Access Tier</label>
+              <select id="tier-select-ck1089" data-staff-name="Carlos Mendez" class="tier-select min-h-10 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm px-3 focus:outline-none focus:ring-2 focus:ring-light-primary">
+                <option value="1">Level 1 — AGM / GM / Owner</option>
+                <option value="2">Level 2 — Kitchen Assistant</option>
+                <option value="3">Level 3 — Shift Lead</option>
+                <option value="4" selected>Level 4 — Team Member</option>
+              </select>
+            </div>
+          </article>
+
+          <!-- Staff Row 6: Level 3 -->
+          <article data-staff-card data-name="tasha lin" data-id="ck-2041" data-tier="3" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Tasha Lin</span>
+                <div class="flex items-center gap-1.5">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary">CK-2041</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Shift Lead</span>
+                </div>
+              </div>
+              <span data-tier-badge data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary shrink-0">Level 3</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant/30">
+              <label for="tier-select-ck2041" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Access Tier</label>
+              <select id="tier-select-ck2041" data-staff-name="Tasha Lin" class="tier-select min-h-10 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm px-3 focus:outline-none focus:ring-2 focus:ring-light-primary">
+                <option value="1">Level 1 — AGM / GM / Owner</option>
+                <option value="2">Level 2 — Kitchen Assistant</option>
+                <option value="3" selected>Level 3 — Shift Lead</option>
+                <option value="4">Level 4 — Team Member</option>
+              </select>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Tier Permissions Reference -->
+      <section aria-labelledby="tier-legend-heading" class="rounded-xl bg-light-surface-container-low p-gutter-md border border-light-outline-variant/40 flex flex-col gap-gutter-xs">
+        <h2 id="tier-legend-heading" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Tier Visibility Rules</h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Lower tiers only see tools for their role; restricted admin and cost screens stay completely hidden.</p>
+      </section>
+
+    </main>
+
+    <!-- Add Staff Modal -->
+    <div id="add-staff-modal" hidden role="dialog" aria-modal="true" aria-labelledby="add-staff-title" class="fixed inset-0 z-40 bg-light-on-surface/50 flex items-end justify-center p-gutter-md">
+      <div class="w-full max-w-md rounded-xl bg-light-surface-container-lowest p-gutter-lg shadow-lg border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="add-staff-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Add Team Member</h2>
+          <button id="close-add-staff-btn" type="button" aria-label="Close modal" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="add-staff-form" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="new-staff-name" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full Name</label>
+            <input id="new-staff-name" type="text" required placeholder="e.g. Samira Patel" class="w-full min-h-[44px] rounded-lg bg-light-surface border border-light-outline-variant px-3 font-body text-body-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="new-staff-id" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Employee ID</label>
+              <input id="new-staff-id" type="text" required placeholder="CK-1095" class="w-full min-h-[44px] rounded-lg bg-light-surface border border-light-outline-variant px-3 font-mono text-mono-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="new-staff-tier" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Access Level</label>
+              <select id="new-staff-tier" class="w-full min-h-[44px] rounded-lg bg-light-surface border border-light-outline-variant px-3 font-label text-label-sm text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+                <option value="4" selected>Level 4</option>
+                <option value="3">Level 3</option>
+                <option value="2">Level 2</option>
+                <option value="1">Level 1</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full min-h-[48px] rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-lg">Save Team Member</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var filterBtns = document.querySelectorAll('.tier-filter-btn');
+      var searchInput = document.getElementById('staff-search');
+      var staffList = document.getElementById('staff-list');
+      var rosterCount = document.getElementById('roster-count');
+      var toast = document.getElementById('tier-toast');
+      var toastText = document.getElementById('tier-toast-text');
+      var activeTier = 'all';
+
+      var tierStyles = {
+        '1': { label: 'Level 1', role: 'GM / Owner', cls: 'font-label text-label-sm px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary shrink-0' },
+        '2': { label: 'Level 2', role: 'Kitchen Assistant', cls: 'font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary text-light-on-secondary shrink-0' },
+        '3': { label: 'Level 3', role: 'Shift Lead', cls: 'font-label text-label-sm px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary shrink-0' },
+        '4': { label: 'Level 4', role: 'Team Member', cls: 'font-label text-label-sm px-2.5 py-1 rounded-full bg-light-surface-container-low text-light-on-surface-variant shrink-0' }
+      };
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.hidden = false;
+      }
+
+      function applyFilters() {
+        var q = (searchInput.value || '').trim().toLowerCase();
+        var cards = staffList.querySelectorAll('[data-staff-card]');
+        var visible = 0;
+        cards.forEach(function (card) {
+          var matchesTier = activeTier === 'all' || card.getAttribute('data-tier') === activeTier;
+          var matchesSearch = !q || card.getAttribute('data-name').indexOf(q) !== -1 || card.getAttribute('data-id').indexOf(q) !== -1;
+          card.hidden = !(matchesTier && matchesSearch);
+          if (!card.hidden) visible++;
+        });
+        rosterCount.textContent = visible + ' shown';
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeTier = btn.getAttribute('data-tier-filter');
+          filterBtns.forEach(function (b) {
+            var isSelected = b === btn;
+            b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            b.className = isSelected
+              ? 'tier-filter-btn shrink-0 min-h-[36px] px-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm'
+              : 'tier-filter-btn shrink-0 min-h-[36px] px-3.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface-variant font-label text-label-sm';
+          });
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      function bindTierSelect(selectEl) {
+        selectEl.addEventListener('change', function () {
+          var card = selectEl.closest('[data-staff-card]');
+          var tier = selectEl.value;
+          var style = tierStyles[tier];
+          card.setAttribute('data-tier', tier);
+          var badge = card.querySelector('[data-tier-badge]');
+          badge.textContent = style.label;
+          badge.className = style.cls;
+          showToast(selectEl.getAttribute('data-staff-name') + ' updated to ' + style.label + ' (' + style.role + ').');
+          applyFilters();
+        });
+      }
+
+      document.querySelectorAll('.tier-select').forEach(bindTierSelect);
+
+      var modal = document.getElementById('add-staff-modal');
+      var openBtn = document.getElementById('open-add-staff-btn');
+      var closeBtn = document.getElementById('close-add-staff-btn');
+      var addForm = document.getElementById('add-staff-form');
+
+      openBtn.addEventListener('click', function () { modal.hidden = false; });
+      closeBtn.addEventListener('click', function () { modal.hidden = true; });
+      modal.addEventListener('click', function (e) { if (e.target === modal) modal.hidden = true; });
+
+      addForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('new-staff-name').value.trim();
+        var empId = document.getElementById('new-staff-id').value.trim().toUpperCase();
+        var tier = document.getElementById('new-staff-tier').value;
+        if (!name || !empId) return;
+        var style = tierStyles[tier];
+        var selectId = 'tier-select-' + empId.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+        var article = document.createElement('article');
+        article.setAttribute('data-staff-card', '');
+        article.setAttribute('data-name', name.toLowerCase());
+        article.setAttribute('data-id', empId.toLowerCase());
+        article.setAttribute('data-tier', tier);
+        article.className = 'rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm';
+        article.innerHTML =
+          '<div class="flex items-start justify-between gap-gutter-sm">' +
+            '<div class="flex flex-col min-w-0">' +
+              '<span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface"></span>' +
+              '<div class="flex items-center gap-1.5">' +
+                '<span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary"></span>' +
+                '<span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant"></span>' +
+              '</div>' +
+            '</div>' +
+            '<span data-tier-badge data-design-text-token="label-sm" class="' + style.cls + '">' + style.label + '</span>' +
+          '</div>' +
+          '<div class="flex items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant/30">' +
+            '<label for="' + selectId + '" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Access Tier</label>' +
+            '<select id="' + selectId + '" data-staff-name="' + name.replace(/"/g, '&quot;') + '" class="tier-select min-h-[38px] rounded-lg bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm px-3 focus:outline-none focus:ring-2 focus:ring-light-primary">' +
+              '<option value="1"' + (tier === '1' ? ' selected' : '') + '>Level 1 — AGM / GM / Owner</option>' +
+              '<option value="2"' + (tier === '2' ? ' selected' : '') + '>Level 2 — Kitchen Assistant</option>' +
+              '<option value="3"' + (tier === '3' ? ' selected' : '') + '>Level 3 — Shift Lead</option>' +
+              '<option value="4"' + (tier === '4' ? ' selected' : '') + '>Level 4 — Team Member</option>' +
+            '</select>' +
+          '</div>';
+
+        var spans = article.querySelectorAll('span');
+        spans[0].textContent = name;
+        spans[1].textContent = empId;
+        spans[2].textContent = '• ' + style.role;
+
+        staffList.prepend(article);
+        bindTierSelect(article.querySelector('.tier-select'));
+        addForm.reset();
+        modal.hidden = true;
+        showToast(name + ' (' + empId + ') added at ' + style.label + '.');
+        applyFilters();
+      });
+    })();
+  </script>
+
+
+
+</body></html>
